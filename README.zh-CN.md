@@ -85,7 +85,7 @@ DSH 的 profile 是相互隔离的；桌面 App 的 `desktop` profile 由 Electr
 应用管理，`dsh plugin --profile desktop …` 会被拒绝。请按你的运行方式安装：
 
 **桌面 App**：在侧栏打开 **插件**，选择 **添加插件**，输入
-`@longbowzz/dsh-codegraph@0.4.0`，安装；如果提示启用 bundle，选择启用。
+`@longbowzz/dsh-codegraph@0.4.1`，安装；如果提示启用 bundle，选择启用。
 
 **Web / CLI profile**（`dsh web` 使用 `web` profile）：
 
@@ -112,7 +112,7 @@ cat ~/.dsh/profiles/web/package.json
 - **Node.js 18+**：运行 Skill 脚本；生成和查看产物不需要运行时 `npm install`。
 - **Node.js 22.20+**：使用 `npx skills` CLI 时需要。
 - 点击跳源码需要受支持的编辑器（VS Code、Cursor、JetBrains 系列）；没有的话选 **Web** 编辑器，在页内面板打开源码。
-- **DeepSeek Harness 0.2.x**：使用 DSH bundle 时。
+- **DeepSeek Harness 0.3.x**：使用 DSH bundle 时。
 
 ## 使用
 

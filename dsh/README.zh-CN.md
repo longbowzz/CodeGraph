@@ -12,7 +12,7 @@
 
 ## 安装
 
-需要 Node.js 18+ 和 DSH 0.2.x。安装已发布的 bundle：
+需要 Node.js 18+ 和 DSH 0.3.x。安装已发布的 bundle：
 
 ```bash
 dsh plugin --profile web add -w @longbowzz/dsh-codegraph

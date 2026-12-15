@@ -22,12 +22,12 @@ This bundle turns [CodeGraph](../README.md) into a Harness capability:
 
 ## Install
 
-Requires Node.js 18+ and DSH 0.2.x. DSH profiles are isolated, and the
+Requires Node.js 18+ and DSH 0.3.x. DSH profiles are isolated, and the
 Desktop app's `desktop` profile is managed by the Electron application — the
 `dsh plugin --profile desktop …` command is rejected.
 
 **Desktop app:** open **Plugins** in the sidebar, choose **Add plugin**, enter
-`@longbowzz/dsh-codegraph@0.4.0`, install it, and enable the bundle if prompted.
+`@longbowzz/dsh-codegraph@0.4.1`, install it, and enable the bundle if prompted.
 
 **Web / CLI profiles** (`dsh web` uses the `web` profile):
 

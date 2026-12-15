@@ -96,7 +96,7 @@ the Electron application — the `dsh plugin --profile desktop …` command is
 rejected. Use the install path that matches how you run DSH:
 
 **Desktop app:** open **Plugins** in the sidebar, choose **Add plugin**, enter
-`@longbowzz/dsh-codegraph@0.4.0`, install it, and enable the bundle if prompted.
+`@longbowzz/dsh-codegraph@0.4.1`, install it, and enable the bundle if prompted.
 
 **Web / CLI profiles** (`dsh web` uses the `web` profile):
 
@@ -131,7 +131,7 @@ See [`dsh/README.md`](dsh/README.md).
 - **Node.js 22.20+** for the `npx skills` CLI.
 - A supported editor for click-to-source (VS Code, Cursor, JetBrains IDEs), or
   choose the **Web** editor to open source in an in-page panel.
-- **DeepSeek Harness 0.2.x** for the DSH bundle.
+- **DeepSeek Harness 0.3.x** for the DSH bundle.
 
 ## Use
 
